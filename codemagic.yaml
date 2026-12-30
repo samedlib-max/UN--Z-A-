@@ -13,7 +13,7 @@ workflows:
         script: |
           set -e
           mkdir -p "$CM_BUILD_DIR/source"
-          unzip -q UNI-Z-AI-Android-Project.zip -d "$CM_BUILD_DIR/source"
+          unzip -q "UNI-Z-AI-Android-Project(1).zip" -d "$CM_BUILD_DIR/source" 
 
       - name: Gradle 8.2.1 yüklə
         script: |
